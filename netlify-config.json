@@ -1,0 +1,30 @@
+{
+  "name": "anwar-enterprise-accounting",
+  "version": "1.0.0",
+  "description": "ANWAR ENTERPRISE - Complete Accounting System",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "ANWAR",
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^10.7.1"
+  },
+  "netlify": {
+    "headers": {
+      "/*": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization"
+      }
+    },
+    "redirects": [
+      {
+        "from": "/*",
+        "to": "/index.html",
+        "status": 200
+      }
+    ]
+  }
+}
